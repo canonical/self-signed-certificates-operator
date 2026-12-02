@@ -37,7 +37,7 @@ jobs:
     permissions:
       contents: read
       issues: write
-    uses: canonical/identity-credentials-workflows/.github/workflows/charm-secscan.yaml@v3.2.0
+    uses: canonical/identity-credentials-workflows/.github/workflows/charm-secscan.yaml@v3.3.0
     with:
       charm: self-signed-certificates
       track: "1"
